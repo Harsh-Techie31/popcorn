@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@rive-app/react-webgl2": "^4.39.0",
-    "@xyflow/react": "^12.12.1",
+    "@xyflow/react": "^13.1.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.18.3"
